@@ -1,10 +1,7 @@
 title: Personal Blog
-author: 
-  name: Topiscus
+author: Topiscus
 description: Reflections on Technology
 show_excerpts: true
 theme: minima
-baseurl: /topiscus.github.io
-minima:
-  social_links:
-    github: Topiscus
+baseurl: ""
+github_username: Topiscus
