@@ -1,5 +1,6 @@
+---
 layout: page
 title: About
 permalink: /about/
 ---
-In Progress...
+This section is currently being built...
