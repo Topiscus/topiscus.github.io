@@ -1,5 +1,6 @@
 ---
 layout: post
+date: 2026-12-09
 title: "Choosing deliberate effort"
 ---
 I found myself preoccupied with a nasty thought of never rising above the competition that is the current entry level job market, namely in the tech industry.
